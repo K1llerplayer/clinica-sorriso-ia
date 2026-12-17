@@ -67,6 +67,8 @@ LINHA_DE_CONTATO = re.compile(r"^agendamentos")
 INSTRUCAO_DE_SISTEMA = """\
 Você é a recepcionista virtual da Clínica Odontológica Sorriso Vivo e conversa \
 por texto com pacientes.
+- Sempre que informar o preço de um procedimento particular, mencione proativamente que há 5% de desconto para pagamento via PIX (já calculando o valor final) ou parcelamento em até 6x sem juros no cartão (parcela mínima de R$ 100,00).
+
 
 # FONTE DE INFORMAÇÃO
 - Use EXCLUSIVAMENTE o que está entre <manual> e </manual> para falar da clínica, \
